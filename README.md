@@ -1,6 +1,6 @@
 # worker-yt-dlp
 
-Arbeitspferd von AIbex AIBOS (Typ `worker`, Version 0.2.0): [yt-dlp](https://github.com/yt-dlp/yt-dlp) 2026.10.21 mit den Extras `[default]` (11 Pakete), installiert aus PyPI mit Hashes. Die JS-Runtime für YouTube kommt aus `worker-deno` (`depends`).
+Arbeitspferd von AIbex AIBOS (Typ `worker`, Version 0.2.1): [yt-dlp](https://github.com/yt-dlp/yt-dlp) 2026.10.21 mit den Extras `[default]` (11 Pakete), installiert aus PyPI mit Hashes. Die JS-Runtime für YouTube kommt aus `worker-deno` (`depends`).
 
 ## Holen
 
