@@ -1,5 +1,5 @@
 name: worker-yt-dlp
-version: 0.2.1-rc1
+version: 0.2.1
 type: worker
 description: "Arbeitspferd yt-dlp: lädt Videos und ihre Metadaten von YouTube und vielen anderen Seiten (yt-dlp[default], JS-Runtime aus worker-deno)"
 license: Apache-2.0
